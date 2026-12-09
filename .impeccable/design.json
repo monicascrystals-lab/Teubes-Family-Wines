@@ -1,0 +1,160 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-08T19:22:10.253Z",
+  "title": "Design System: Teubes Family Wines",
+  "extensions": {
+    "colorMeta": {
+      "warm-sand": {
+        "role": "tertiary",
+        "displayName": "Warm Sand",
+        "tonalRamp": ["#150B00", "#302411", "#4D402C", "#6B5E49", "#8C7E68", "#AE9F89", "#D1C2AA", "#F5E6CE"]
+      },
+      "deep-olive": {
+        "role": "primary",
+        "displayName": "Deep Olive",
+        "tonalRamp": ["#0D0F00", "#252904", "#414622", "#5F643F", "#7E855E", "#A0A67E", "#C2C9A0", "#E6EDC3"]
+      },
+      "pale-cream": {
+        "role": "neutral",
+        "displayName": "Pale Cream",
+        "tonalRamp": ["#0F0E00", "#2A2803", "#464421", "#64633E", "#84835D", "#A5A47D", "#C8C79F", "#ECEBC2"]
+      },
+      "dark-burgundy": {
+        "role": "secondary",
+        "displayName": "Dark Burgundy",
+        "tonalRamp": ["#230000", "#45130E", "#66302A", "#874E47", "#AA6E65", "#CE8F86", "#F3B1A7", "#FFE0DB"]
+      },
+      "text-olive": {
+        "role": "neutral",
+        "displayName": "Supporting Olive",
+        "tonalRamp": ["#0D0F00", "#262814", "#42452F", "#60634C", "#7F836B", "#A1A48B", "#C3C7AD", "#E7EBD0"]
+      }
+    },
+    "typographyMeta": {
+      "display": {
+        "displayName": "Cormorant Display",
+        "purpose": "Hero headlines and expressive section headings."
+      },
+      "headline": {
+        "displayName": "Cormorant Headline",
+        "purpose": "Editorial section hierarchy."
+      },
+      "body": {
+        "displayName": "Manrope Body",
+        "purpose": "Descriptions and practical visitor information."
+      },
+      "label": {
+        "displayName": "Manrope Label",
+        "purpose": "Navigation, folio labels, and compact metadata."
+      }
+    },
+    "shadows": [
+      {
+        "name": "sticky-header-rule",
+        "value": "0 1px 0 rgba(38, 42, 5, 0.14)",
+        "purpose": "Separate the scrolled header from page content."
+      }
+    ],
+    "motion": [
+      {
+        "name": "interaction",
+        "value": "220ms ease",
+        "purpose": "Small button, link, and icon state changes."
+      },
+      {
+        "name": "mobile-menu",
+        "value": "400ms cubic-bezier(0.22, 1, 0.36, 1)",
+        "purpose": "Expand and collapse the mobile navigation."
+      },
+      {
+        "name": "image-hover",
+        "value": "700ms cubic-bezier(0.2, 0.7, 0.2, 1)",
+        "purpose": "Subtle gallery-image hover scale."
+      }
+    ],
+    "breakpoints": [
+      { "name": "wide-layout", "value": "1180px" },
+      { "name": "navigation", "value": "980px" },
+      { "name": "mobile", "value": "680px" }
+    ]
+  },
+  "components": [
+    {
+      "name": "Burgundy Action",
+      "kind": "button",
+      "refersTo": "button-primary",
+      "description": "Confident primary action on pale surfaces.",
+      "html": "<a class=\"ds-button-primary\" href=\"#\">Call about the menu <svg aria-hidden=\"true\" viewBox=\"0 0 24 24\"><path d=\"M4 12h15M13 5l7 7-7 7\"/></svg></a>",
+      "css": ".ds-button-primary{display:inline-flex;min-height:3.35rem;align-items:center;justify-content:center;gap:1.6rem;padding:.85rem 1.15rem .85rem 1.35rem;border:1px solid transparent;border-radius:0;color:var(--cream);background:var(--burgundy);font:700 .7rem/1.2 Manrope,Arial,sans-serif;letter-spacing:.11em;text-decoration:none;text-transform:uppercase;transition:background-color 220ms ease,color 220ms ease,border-color 220ms ease}.ds-button-primary svg{width:1.1rem;height:1.1rem;fill:none;stroke:currentColor;stroke-width:1.4;stroke-linecap:round;stroke-linejoin:round;transition:transform 220ms ease}.ds-button-primary:hover{color:var(--burgundy);border-color:var(--burgundy);background:transparent}.ds-button-primary:hover svg{transform:translateX(4px)}.ds-button-primary:focus-visible{outline:2px solid currentColor;outline-offset:4px}"
+    },
+    {
+      "name": "Light Action",
+      "kind": "button",
+      "refersTo": "button-light",
+      "description": "Hero action with olive text on pale cream.",
+      "html": "<a class=\"ds-button-light\" href=\"#\">Explore our wines <svg aria-hidden=\"true\" viewBox=\"0 0 24 24\"><path d=\"M4 12h15M13 5l7 7-7 7\"/></svg></a>",
+      "css": ".ds-button-light{display:inline-flex;min-height:3.35rem;align-items:center;justify-content:center;gap:1.6rem;padding:.85rem 1.15rem .85rem 1.35rem;border:1px solid transparent;border-radius:0;color:var(--olive);background:var(--cream);font:700 .7rem/1.2 Manrope,Arial,sans-serif;letter-spacing:.11em;text-decoration:none;text-transform:uppercase;transition:background-color 220ms ease,color 220ms ease,border-color 220ms ease}.ds-button-light svg{width:1.1rem;height:1.1rem;fill:none;stroke:currentColor;stroke-width:1.4;stroke-linecap:round;stroke-linejoin:round;transition:transform 220ms ease}.ds-button-light:hover{color:var(--cream);border-color:var(--cream);background:transparent}.ds-button-light:hover svg{transform:translateX(4px)}.ds-button-light:focus-visible{outline:2px solid currentColor;outline-offset:4px}"
+    },
+    {
+      "name": "Folio Navigation Link",
+      "kind": "nav",
+      "refersTo": "navigation-link",
+      "description": "Thin-rule link for the hero's Wine, Visit, and Stay paths.",
+      "html": "<a class=\"ds-folio-link\" href=\"#wine\"><span>01</span><strong>Wine</strong><svg aria-hidden=\"true\" viewBox=\"0 0 24 24\"><path d=\"M6 18 18 6M8 6h10v10\"/></svg></a>",
+      "css": ".ds-folio-link{display:grid;grid-template-columns:2.1rem 1fr auto;align-items:center;gap:.85rem;min-height:3.6rem;border-top:1px solid rgba(238,237,196,.44);border-bottom:1px solid rgba(238,237,196,.44);color:var(--cream);text-decoration:none;transition:padding 220ms ease,color 220ms ease}.ds-folio-link span{font:italic 1rem 'Cormorant Garamond',Georgia,serif}.ds-folio-link strong{font:600 .75rem Manrope,Arial,sans-serif;letter-spacing:.12em;text-transform:uppercase}.ds-folio-link svg{width:.95rem;height:.95rem;fill:none;stroke:currentColor;stroke-width:1.4;stroke-linecap:round;stroke-linejoin:round}.ds-folio-link:hover{padding-inline:.35rem;color:#fff}.ds-folio-link:focus-visible{outline:2px solid currentColor;outline-offset:4px}"
+    },
+    {
+      "name": "Wine Entry",
+      "kind": "card",
+      "refersTo": "wine-entry",
+      "description": "Square-edged bottle entry separated by shared grid rules.",
+      "html": "<article class=\"ds-wine-entry\"><img src=\"/images/files/1_syrah-grenache.png\" alt=\"Syrah Grenache bottle by Teubes Family Wines\"><h3>Syrah Grenache</h3><p>Variety details to be confirmed</p></article>",
+      "css": ".ds-wine-entry{min-width:0;padding:1.2rem 1rem 1.5rem;border-right:1px solid rgba(38,42,5,.25);border-bottom:1px solid rgba(38,42,5,.25);color:var(--olive);background:transparent}.ds-wine-entry img{display:block;width:100%;height:14rem;object-fit:contain}.ds-wine-entry h3{margin:1rem 0 0;font:500 1.5rem/1.05 'Cormorant Garamond',Georgia,serif}.ds-wine-entry p{margin:.55rem 0 0;color:var(--text-olive);font:400 .76rem/1.5 Manrope,Arial,sans-serif}"
+    },
+    {
+      "name": "Gallery Tile",
+      "kind": "custom",
+      "refersTo": "gallery-tile",
+      "description": "Full-bleed supplied photograph with a quiet caption and lightbox affordance.",
+      "html": "<button class=\"ds-gallery-tile\" type=\"button\"><img src=\"/images/files/teubes-in.jpg\" alt=\"Dining room inside the Teubes estate\"><span>A place to gather</span></button>",
+      "css": ".ds-gallery-tile{position:relative;display:block;width:100%;height:15rem;padding:0;overflow:hidden;border:0;border-radius:0;color:var(--cream);background:var(--olive);text-align:left;cursor:zoom-in}.ds-gallery-tile img{width:100%;height:100%;object-fit:cover;transition:transform 700ms cubic-bezier(.2,.7,.2,1)}.ds-gallery-tile span{position:absolute;inset:auto 0 0;padding:2.6rem 1rem .9rem;background:linear-gradient(0deg,rgba(20,22,5,.78),transparent);font:400 1.2rem 'Cormorant Garamond',Georgia,serif}.ds-gallery-tile:hover img,.ds-gallery-tile:focus-visible img{transform:scale(1.035)}.ds-gallery-tile:focus-visible{outline:2px solid currentColor;outline-offset:4px}"
+    }
+  ],
+  "narrative": {
+    "northStar": "West Coast Field Ledger",
+    "overview": "The site treats the estate as a place to discover, not a hospitality template to browse. Generous sand and cream fields, olive and burgundy ink, and locally supplied photography create a grounded editorial voice; the video-led opening keeps that voice immediate and cinematic. Cormorant Garamond carries expressive headlines while Manrope keeps practical details clear. Thin folio rules and section indices provide structure without enclosing the page in rounded cards.",
+    "keyCharacteristics": [
+      "West Coast warmth, expressed through the supplied palette and estate imagery.",
+      "Large editorial type balanced against readable practical information.",
+      "A folio-like index, quiet rules, and open asymmetric layouts."
+    ],
+    "rules": [
+      {
+        "name": "The Four-Color Rule",
+        "body": "Keep the supplied colors in recognizable roles. Use burgundy as an accent, not as a second page-wide background.",
+        "section": "colors"
+      },
+      {
+        "name": "The Two-Voice Rule",
+        "body": "Use Cormorant Garamond for editorial emphasis and Manrope for functional reading; do not introduce a third display face.",
+        "section": "typography"
+      },
+      {
+        "name": "The Flat Field Rule",
+        "body": "Keep sections and wine entries on the page plane; do not add card shadows to create artificial depth.",
+        "section": "elevation"
+      }
+    ],
+    "dos": [
+      "Do use the local estate imagery and self-hosted type before reaching for generic stock.",
+      "Do preserve clear contrast over video and photographs with a restrained dark overlay.",
+      "Do keep product grids, labels, and practical visit details legible at small widths.",
+      "Do respect reduced motion and reserve the image reveal for a single editorial moment."
+    ],
+    "donts": [
+      "Don't introduce rounded card systems, drop shadows, or decorative glass effects.",
+      "Don't use gradients for text or as a substitute for imagery; the hero overlay is only for contrast.",
+      "Don't add a third display typeface or bright colors outside the supplied palette."
+    ]
+  }
+}
