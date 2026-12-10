@@ -438,7 +438,7 @@ function App() {
                   poster="/images/files/teubes-in2.jpg"
                   onError={() => setVideoFailed(true)}
                 >
-                  <source src="/video/teubes.mp4" type="video/mp4" />
+                  <source src="/video/teubes-head.mp4" type="video/mp4" />
                 </video>
               )}
             </div>
@@ -485,16 +485,12 @@ function App() {
                 </a>
               </div>
               <RevealImage className="introduction__photo">
-                <video
-                  autoPlay={!reducedMotion}
-                  muted
-                  loop
-                  playsInline
-                  preload="metadata"
-                  aria-hidden="true"
-                >
-                  <source src="/video/grape.mp4" type="video/mp4" />
-                </video>
+                <img
+                  src="/images/vineyard.jpg"
+                  alt="Vineyard at Teubes Family Wines"
+                  loading="lazy"
+                  decoding="async"
+                />
               </RevealImage>
             </div>
           </section>
